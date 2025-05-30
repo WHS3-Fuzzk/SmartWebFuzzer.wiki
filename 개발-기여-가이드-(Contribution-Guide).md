@@ -65,7 +65,7 @@ docs: README 오타 수정
 
 ```bash
 # 린트 확인
-pylint ./src
+pylint src/
 # 코드 스타일 자동 적용
 black .
 ```
