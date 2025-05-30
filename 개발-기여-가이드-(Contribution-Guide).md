@@ -29,7 +29,7 @@ feat/<기능명> | 새로운 기능 개발 | develop | develop
 
    * **모든 검사에 통과**한 커밋만 `develop` 브랜치로 병합할 수 있습니다.
 
-4. **Merge 조건 (feat/* → develop)**
+4. **Merge 조건 (feat/<기능명> → develop)**
    * 모든 CI 상태 체크 **pass**
 
 5. **릴리스 준비 (develop → main)**
