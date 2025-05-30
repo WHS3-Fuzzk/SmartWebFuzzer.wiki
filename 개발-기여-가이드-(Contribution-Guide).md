@@ -1,8 +1,9 @@
 이 문서는 본 프로젝트에 기여하고자 하는 개발자들을 위한 안내서입니다.
----
+
 # 1. 브랜치 전략 (GitFlow 기반)
 
-우리는 GitFlow 전략을 기반으로 사용합니다. 모든 작업 브랜치는 develop 를 기준으로 분기하며, 다음 규칙을 따릅니다.
+본 프로젝트는 GitFlow 전략을 기반으로 사용합니다.  
+모든 작업 브랜치는 develop 를 기준으로 분기하며, 다음 규칙을 따릅니다.  
 
 참고 영상: [(알아두면 개발팀장가능) GitFlow vs Trunk-based 협업방식](https://youtu.be/EV3FZ3cWBp8?si=PRtQBwxFFnukaf7W)
 
@@ -28,7 +29,7 @@ feat/<기능명> | 새로운 기능 개발 | develop | develop
 
    * **모든 검사에 통과**한 커밋만 `develop` 브랜치로 병합할 수 있습니다.
 
-4. **Merge 조건 (feat/** → develop)**
+4. **Merge 조건 (feat/* → develop)**
    * 모든 CI 상태 체크 **pass**
 
 5. **릴리스 준비 (develop → main)**
@@ -73,3 +74,19 @@ black .
 # 4. 기여 전 체크리스트
 - [ ] 로컬에서 테스트 완료
 - [ ] 린트/포맷 통과
+
+# 5. 개발 환경 구성: Docker 기반
+
+본 프로젝트는 개발에 필요한 모든 인프라 서비스(PostgreSQL, Redis 등)를 Docker를 이용해 관리합니다.  
+이러한 서비스들은 별도로 설치할 필요 없이, `docker-compose` 명령어 한 번으로 자동 실행되도록 구성되어 있습니다.  
+이를 통해 로컬 OS(Mac, Windows, Linux 등)에 상관없이, **동일한 실행 절차와 매뉴얼**로 개발 환경을 통일할 수 있습니다.
+
+```bash
+# 의존 서비스 실행 (예: PostgreSQL, Redis 등)
+docker-compose up -d
+```
+
+컨테이너 상태 확인
+```bash
+docker-compose ps
+```
