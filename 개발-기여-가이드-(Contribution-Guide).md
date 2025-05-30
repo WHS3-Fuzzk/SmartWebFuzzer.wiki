@@ -3,8 +3,8 @@
 # 1. 브랜치 전략 (GitFlow 기반)
 
 우리는 GitFlow 전략을 기반으로 사용합니다. 모든 작업 브랜치는 develop 를 기준으로 분기하며, 다음 규칙을 따릅니다.
-참고
 
+참고 영상: [(알아두면 개발팀장가능) GitFlow vs Trunk-based 협업방식](https://youtu.be/EV3FZ3cWBp8?si=PRtQBwxFFnukaf7W)
 
 브랜치 이름 패턴 | 용도 | Base | Merge Target
 -- | -- | -- | --
