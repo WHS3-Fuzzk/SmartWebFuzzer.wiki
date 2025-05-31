@@ -61,8 +61,10 @@ docs: README 오타 수정
 
 # 3. 코드 스타일
 
-* Linter: Pylint
-* Formatter: Black
+
+* Linter: [Pylint](https://marketplace.visualstudio.com/items?itemName=ms-python.pylint)
+* Formatter: [Black](https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter)
+
 
 ```bash
 # 린트 확인
