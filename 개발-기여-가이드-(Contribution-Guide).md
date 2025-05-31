@@ -81,6 +81,7 @@ black .
 이러한 서비스들은 별도로 설치할 필요 없이, `docker-compose` 명령어 한 번으로 자동 실행되도록 구성되어 있습니다.  
 이를 통해 로컬 OS(Mac, Windows, Linux 등)에 상관없이, **동일한 실행 절차와 매뉴얼**로 개발 환경을 통일할 수 있습니다.
 
+컨테이너 시작
 ```bash
 # 의존 서비스 실행 (예: PostgreSQL, Redis 등)
 docker-compose up -d
@@ -89,4 +90,9 @@ docker-compose up -d
 컨테이너 상태 확인
 ```bash
 docker-compose ps
+```
+
+컨테이너 중지
+```bash
+docker-compose stop
 ```
