@@ -5,6 +5,7 @@ pip install flower
 ```
 ## 2. Flower 실행
 ```sh
+cd src/
 celery -A fuzzing_scheduler.fuzzing_scheduler flower
 ```
 
